@@ -1,0 +1,283 @@
+.page-header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  min-height: 292px;
+  padding: 0 50px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding-left: 0;
+  font-size: 18px;
+  line-height: 1.2;
+  list-style: circle inside;
+}
+
+.nav-menu__item {
+  white-space: nowrap;
+}
+
+.nav-menu__item_plain {
+  list-style-type: none;
+}
+
+.nav-menu__link_current {
+  text-decoration: none;
+}
+
+.logo {
+  display: block;
+  width: 131px;
+}
+
+.logo__image {
+  display: block;
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 1.2;
+}
+
+.page-header__contacts {
+  justify-self: end;
+  max-width: 202px;
+}
+
+.shade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: #000;
+  opacity: 0.6;
+}
+
+.intro {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 757px;
+  padding: 98px 50px 52px;
+  color: #fff;
+  background: url(../images/cover.jpg) no-repeat center / cover;
+}
+
+.intro__title {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: auto;
+  font-size: 100px;
+  line-height: 1.22;
+  text-transform: uppercase;
+}
+
+.intro__row_side_left {
+  align-self: flex-start;
+}
+
+.intro__row_side_center {
+  align-self: center;
+}
+
+.intro__row_side_right {
+  align-self: flex-end;
+}
+
+.wide-letters {
+  letter-spacing: 40px;
+}
+
+.intro__footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.intro__slogan {
+  font-size: 22px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  word-spacing: 17px;
+}
+
+.action-button {
+  min-width: 256px;
+  margin: 0;
+  border: 1px solid #fff;
+  border-radius: 0;
+  padding: 11px 20px;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.section-heading {
+  font-size: 40px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.lots {
+  padding: 186px 24px 0;
+}
+
+.lots__heading {
+  padding: 0 40px 25px;
+}
+
+.lots__list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 24px;
+  list-style: none;
+}
+
+.lots__item {
+  width: 334px;
+  min-height: 596px;
+}
+
+.lot-link {
+  display: block;
+  height: 100%;
+  color: #fff;
+  text-decoration: none;
+}
+
+.lot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 50px 40px 48px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.lot_cover_film {
+  background-image: url(../images/card-lot-01.jpg);
+}
+
+.lot_cover_book {
+  background-image: url(../images/card-lot-02.jpg);
+}
+
+.lot_cover_painting {
+  background-image: url(../images/card-lot-03.jpg);
+}
+
+.lot__heading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 32px;
+  font-size: 22px;
+  line-height: 1.18;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.lot__description {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.lots__more {
+  display: inline-block;
+  margin: 28px 40px 0;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 334px auto;
+  gap: 24px;
+  padding: 160px 24px 0;
+}
+
+.about__badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+  height: 240px;
+  margin-inline: auto;
+  border-radius: 50%;
+  background-color: #000;
+}
+
+.about__badge-image {
+  width: 142px;
+}
+
+.about__heading {
+  padding: 102px 0 82px;
+}
+
+.about__paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.page-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 180px 50px 80px;
+}
+
+.page-footer__nav {
+  justify-self: center;
+}
+
+.footer-menu {
+  font-size: 18px;
+  line-height: 1.17;
+  text-align: center;
+  list-style: none;
+}
+
+.footer-menu__link_current {
+  text-decoration: none;
+}
+
+.social {
+  display: flex;
+  justify-content: flex-end;
+  gap: 48px;
+  list-style: none;
+}
+
+.social__link {
+  display: block;
+  width: 48px;
+}
+
+.social__icon {
+  display: block;
+}
